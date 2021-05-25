@@ -20,7 +20,7 @@ This Quickstart can be used to:
 
 # 1. Setting up
 
-## Atom and CQL Package
+## 1.1 Atom and CQL Package
 
 1. Download and Install [Atom](https://atom.io/), a free and open source text editor
 
@@ -28,7 +28,7 @@ This Quickstart can be used to:
 
 Click on `File > Settings`. This will bring up the Settings View. Here, select Install and type the name of the package "cql-lanaguage"  within the search box. Click on the install button for the cql-language package. 
   
-## Cloining the git repo
+## 1.2 Cloining the git repo
 
 1. Clone the Connectathon repository: `https://github.com/DBCG/connectathon`.
 
@@ -74,7 +74,7 @@ Each FHIR version contains the measure artifacts for all FHIR based eCQMs. It is
            |-- valueset
 ```
 
-## Executing the CQL
+## 1.3 Executing the CQL
 
 The CQL support in Atom adds syntax highlighting, semantic (error) highlighting, and local execution to CQL files. The .cql files should be located within `input>pagecontent>cql` directory:
 
@@ -112,7 +112,7 @@ Within the tests folder, there is a folder for each CQL library, by name (**note
 
 # 2. Initial build
 
-## Refreshing the IG
+## 2.1 Refreshing the IG
 
 Refreshing the IG includes two steps:
 
