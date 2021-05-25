@@ -20,7 +20,7 @@ This Quickstart can be used to:
 
 # 1. Setting up
 
-## 1.1 Atom and CQL Package
+## 1.1   Atom and CQL Package
 
 1. Download and Install [Atom](https://atom.io/), a free and open source text editor
 
@@ -28,7 +28,7 @@ This Quickstart can be used to:
 
 Click on `File > Settings`. This will bring up the Settings View. Here, select Install and type the name of the package "cql-lanaguage"  within the search box. Click on the install button for the cql-language package. 
   
-## 1.2 Cloining the git repo
+## 1.2   Cloning the git repo
 
 1. Clone the Connectathon repository: `https://github.com/DBCG/connectathon`.
 
