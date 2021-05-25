@@ -26,7 +26,7 @@ This Quickstart can be used to:
 
 2. Install CQL package within Atom https://atom.io/packages/language-cql
 
-Click on File > Settings. This will bring up the Settings View. Here, select Install and type the name of the package "cql-lanaguage"  within the search box. Click on the install button for the cql-language package. 
+Click on `File > Settings`. This will bring up the Settings View. Here, select Install and type the name of the package "cql-lanaguage"  within the search box. Click on the install button for the cql-language package. 
   
 ## Cloining the git repo
 
