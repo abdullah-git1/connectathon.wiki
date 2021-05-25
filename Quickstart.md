@@ -18,7 +18,7 @@ This Quickstart can be used to:
 5. Develop content locally
 
 
-# Setting up
+# 1. Setting up
 
 ## Atom and CQL Package
 
@@ -110,7 +110,7 @@ When opening the .cql file, syntax and error highlighting will be automatically 
 ```
 Within the tests folder, there is a folder for each CQL library, by name (**note** that the name of the file must match the name of the library in order for the evaluator to properly execute the CQL (i.e. EXM124.cql -> EXM124)). 
 
-# Initial build
+# 2. Initial build
 
 ## Refreshing the IG
 
@@ -148,7 +148,7 @@ The default behavior of running _refresh can be adjusted by changing the options
 
 
 
-# Access a FHIR Server
+# 3. Access a FHIR Server
 
 ## **Option 1: Use the hosted cqf-ruler sandbox**
 
@@ -225,7 +225,7 @@ FHIR R4/R4.0.1 Measures
 
 FHIR server must implement $evaluate-measure operation (https://www.hl7.org/fhir/measure-operation-evaluate-measure.html)
 
-# Load and Execute Content
+# 4. Load and Execute Content
 
 These steps can be performed for any Measure. We'll be using the exm130 measure as an example.  Don't forget to set the Body Content-Type to "JSON (application/json)" when doing a PUT or a POST.  You'll get an error like the following if you have the wrong Content-Type:
 
@@ -323,7 +323,7 @@ Follow the same steps above to load content for other measures and evaluate.  To
 The [ReadMe](https://github.com/DBCG/connectathon/blob/master/README.md) page includes available measures and links for the bundles.  
 
 
-# Develop Content Locally
+# 5. Develop Content Locally
 1. Clone the Connectathon repository: `https://github.com/DBCG/connectathon`.
 
 2. Navigate to the desired FHIR version.
